@@ -38,4 +38,4 @@ startup ─▶ Claude (Messages API) ─▶ web search tool ─▶ JSON checked 
 
 Public sources only, so private usage, contracts and prices are never known. Commitment scenarios are sizing hypotheses built on stated assumptions, not quotes.
 
-Built by [Mehdi Zerraf](https://www.linkedin.com/in/mehdi-zerraf).
+Built by [Mehdi Zerraf](https://www.linkedin.com/in/mehdi-zerraf), pair-programming with Claude Code: Claude wrote and tested the code with me, from the API route to the commitment calculator.
