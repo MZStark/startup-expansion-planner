@@ -1,0 +1,98 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Startup Expansion Planner</title>
+  <meta name="description" content="Turn an AI-native startup into a sourced expansion strategy: what it builds, where Claude goes deeper across the API, Claude Code and Claude for Work, and how to size a usage-based commitment." />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Fraunces:opsz,wght@9..144,400;9..144,600&family=Inter:wght@400;500;600&family=JetBrains+Mono:wght@400;500&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+  <div class="sim-banner" role="note">
+    <span class="sim-dot" aria-hidden="true"></span>
+    <span>Simulation tool built for application purposes. Personal project, not affiliated with Anthropic or any company shown.</span>
+  </div>
+
+  <header class="topbar">
+    <a class="brand" href="#">
+      <span class="brand-mark" aria-hidden="true">◆</span>
+      <span>Startup Expansion Planner</span>
+    </a>
+    <div class="author">
+      <span class="author-name">Mehdi Zerraf</span>
+      <a class="btn-ghost small" href="https://www.linkedin.com/in/mehdi-zerraf" target="_blank" rel="noopener">LinkedIn</a>
+      <a class="btn-ghost small" href="https://github.com/MZStark/startup-expansion-planner" target="_blank" rel="noopener">GitHub</a>
+    </div>
+  </header>
+
+  <main>
+    <section class="hero">
+      <p class="eyebrow">Built on Claude · Startup expansion</p>
+      <h1>From startup name to expansion strategy.</h1>
+      <p class="lead">Type the name of an AI-native startup. The planner reads its public sources and builds a sourced expansion strategy: what it builds, where Claude can go deeper across the API, Claude Code and Claude for Work, who decides, and how to size a usage-based commitment.</p>
+
+      <div class="why" id="about">
+        <p class="why-title">What it does</p>
+        <p>Searches public sources with Claude, then builds one view of the account: what the startup builds, AI maturity, priorities, use cases on a value × feasibility matrix with their usage drivers, stakeholders, a 12-month expansion plan, three commitment scenarios with a pricing calculator, competitive defence, risks and a 30/60/90-day plan. Every fact links to its source. Export to Markdown or PDF. Built by Mehdi Zerraf with Claude Code.</p>
+      </div>
+
+      <form id="plan-form" class="search" autocomplete="off">
+        <label class="sr-only" for="company">Company name</label>
+        <input id="company" name="company" type="text" required minlength="2" maxlength="80" placeholder="e.g. Photoroom, Synthesia, Dust…" />
+        <button type="submit" class="btn-primary">Build the strategy</button>
+      </form>
+      <div class="access">
+        <label for="access-code">Access code</label>
+        <input id="access-code" type="password" autocomplete="off" placeholder="Required for live generation" />
+      </div>
+      <p class="hint">Ready examples below open without a code. <button type="button" class="link-btn" id="demo-btn">Open the demo strategy</button></p>
+    </section>
+
+    <section id="loading" class="loading" hidden aria-live="polite">
+      <div class="loading-card">
+        <div class="spinner" aria-hidden="true"></div>
+        <ol class="steps">
+          <li data-step="0">Searching public sources</li>
+          <li data-step="1">Reading product pages, docs, job posts and funding news</li>
+          <li data-step="2">Mapping where Claude goes deeper</li>
+          <li data-step="3">Sizing the commitment and the expansion plan</li>
+        </ol>
+      </div>
+    </section>
+
+    <section id="error" class="error" hidden role="alert"></section>
+
+    <section id="plan" class="plan" hidden aria-live="polite"></section>
+
+    <section id="examples" class="section">
+      <div class="section-head">
+        <p class="eyebrow">Examples</p>
+        <h2>Three AI-native startups in Europe.</h2>
+        <p class="lead small">Strategies already generated open instantly. The others are built live.</p>
+      </div>
+      <div id="examples-grid" class="grid"></div>
+    </section>
+
+    <section id="method" class="section">
+      <div class="section-head">
+        <p class="eyebrow">Method</p>
+        <h2>Built to be trusted in front of a customer.</h2>
+      </div>
+      <div class="rules">
+        <article class="rule"><h3>Facts and hypotheses apart</h3><p>What the company does today carries its source. What it could do is labelled as a hypothesis and tied to a strategic priority.</p></article>
+        <article class="rule"><h3>Priorities before products</h3><p>Every use case starts from something the company is publicly trying to achieve, then maps to a surface (Claude API, Claude Code or Claude for Work) and to what makes its usage grow.</p></article>
+        <article class="rule"><h3>Value, not price</h3><p>Commitments are sized from public signals and stated assumptions, and you enter your own prices. Competitive pressure gets a value answer, never a discount.</p></article>
+      </div>
+      <pre class="pipeline" aria-label="Pipeline">startup ─▶ Claude (Messages API) ─▶ web search ─▶ JSON checked against a schema ─▶ expansion strategy + commitment scenarios</pre>
+    </section>
+
+  </main>
+
+  <footer class="footer">Simulation tool for application purposes · Built by Mehdi Zerraf</footer>
+
+  <script src="app.js"></script>
+</body>
+</html>

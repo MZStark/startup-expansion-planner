@@ -1,0 +1,283 @@
+{
+  "company": "Lumen Notes (fictional demo)",
+  "one_liner": "FICTIONAL STARTUP used to show the output format. Lumen Notes turns sales calls into CRM updates and follow-up emails; model quality and cost per call decide its margins as it moves upmarket.",
+  "snapshot": [
+    {
+      "label": "Product",
+      "value": "AI note-taker for B2B sales teams: transcribes calls, updates the CRM, drafts follow-ups.",
+      "source": "https://example.com/demo"
+    },
+    {
+      "label": "Stage",
+      "value": "Series A, €18M raised (fictional).",
+      "source": "https://example.com/demo"
+    },
+    {
+      "label": "Team",
+      "value": "About 60 people, 25 in engineering (fictional).",
+      "source": "https://example.com/demo"
+    },
+    {
+      "label": "Customers",
+      "value": "Around 900 sales teams, mostly in France and the UK (fictional).",
+      "source": "https://example.com/demo"
+    },
+    {
+      "label": "Recent news",
+      "value": "Launched an 'autopilot' mode that runs follow-up sequences without human review (fictional).",
+      "source": "https://example.com/demo"
+    }
+  ],
+  "what_they_build": {
+    "summary": "LLMs sit at the core of the product: call summaries, CRM field extraction and email drafting, now moving to agents that act on the CRM.",
+    "model_signals": "Job posts mention 'multi-model routing' and evaluation pipelines; no public statement on which provider handles which task (fictional).",
+    "evidence": [
+      {
+        "fact": "Engineering blog describes a routing layer that sends each task to a different model (fictional).",
+        "source": "https://example.com/demo"
+      },
+      {
+        "fact": "Hiring an 'LLM evaluation engineer' and two 'AI product engineers' (fictional).",
+        "source": "https://example.com/demo"
+      }
+    ]
+  },
+  "ai_maturity": {
+    "level": "AI-native",
+    "summary": "The product is built on models; the open question is which model owns which task as agents arrive.",
+    "evidence": [
+      {
+        "fact": "Every product feature runs on an LLM call (fictional).",
+        "source": "https://example.com/demo"
+      },
+      {
+        "fact": "In-house evaluation pipeline in place (fictional).",
+        "source": "https://example.com/demo"
+      }
+    ]
+  },
+  "strategic_priorities": [
+    {
+      "priority": "Move upmarket to enterprise sales teams",
+      "evidence": "CEO interview names enterprise as the 2027 focus (fictional).",
+      "source": "https://example.com/demo"
+    },
+    {
+      "priority": "Ship agents that act, not just summarise",
+      "evidence": "Autopilot mode launched in beta (fictional).",
+      "source": "https://example.com/demo"
+    },
+    {
+      "priority": "Improve gross margin per call",
+      "evidence": "Investor update mentions inference cost as the main COGS line (fictional).",
+      "source": "https://example.com/demo"
+    }
+  ],
+  "use_cases": [
+    {
+      "name": "Autopilot agent that updates the CRM and runs follow-ups",
+      "product": "Claude API",
+      "team": "Product",
+      "business_value": "Reliable multi-step actions on the CRM are the feature enterprise buyers ask for.",
+      "value": "high",
+      "feasibility": "high",
+      "linked_priority": "Ship agents that act, not just summarise",
+      "source": "https://example.com/demo",
+      "usage_driver": "Agent runs per call, times calls per customer"
+    },
+    {
+      "name": "Long-call summaries and objection tracking",
+      "product": "Claude API",
+      "team": "Product",
+      "business_value": "Long context handles hour-long enterprise calls in one pass.",
+      "value": "high",
+      "feasibility": "high",
+      "linked_priority": "Move upmarket to enterprise sales teams",
+      "source": "https://example.com/demo",
+      "usage_driver": "Minutes of calls processed per month"
+    },
+    {
+      "name": "Prompt caching on shared CRM context",
+      "product": "Claude API",
+      "team": "Engineering",
+      "business_value": "Cuts cost per call on repeated account context.",
+      "value": "medium",
+      "feasibility": "high",
+      "linked_priority": "Improve gross margin per call",
+      "source": "https://example.com/demo",
+      "usage_driver": "Calls per account per month"
+    },
+    {
+      "name": "Claude Code for the 25 engineers",
+      "product": "Claude Code",
+      "team": "Engineering",
+      "business_value": "Faster delivery of CRM integrations, the main enterprise blocker.",
+      "value": "high",
+      "feasibility": "high",
+      "linked_priority": "Move upmarket to enterprise sales teams",
+      "source": "https://example.com/demo",
+      "usage_driver": "Engineering headcount"
+    },
+    {
+      "name": "Claude for Work for sales, success and ops",
+      "product": "Claude for Work",
+      "team": "Go-to-market",
+      "business_value": "The team selling an AI product uses AI daily; account research and proposals get faster.",
+      "value": "medium",
+      "feasibility": "high",
+      "linked_priority": "Move upmarket to enterprise sales teams",
+      "source": "https://example.com/demo",
+      "usage_driver": "Non-engineering headcount"
+    }
+  ],
+  "stakeholders": [
+    {
+      "role": "CTO",
+      "influence": "Economic buyer",
+      "cares_about": "Quality and reliability of agent actions; cost per call",
+      "angle": "Run a head-to-head eval on their own autopilot traces."
+    },
+    {
+      "role": "Head of AI",
+      "influence": "Champion",
+      "cares_about": "Owning the model routing decisions",
+      "angle": "Early access to new models and a direct line to applied AI support."
+    },
+    {
+      "role": "CEO / founder",
+      "influence": "Economic buyer",
+      "cares_about": "Enterprise readiness and gross margin",
+      "angle": "Tie the commitment to the enterprise roadmap and margin plan."
+    },
+    {
+      "role": "VP Engineering",
+      "influence": "User",
+      "cares_about": "Shipping integrations faster",
+      "angle": "Claude Code pilot on the integrations team."
+    },
+    {
+      "role": "CFO",
+      "influence": "Gatekeeper",
+      "cares_about": "Predictable inference spend",
+      "angle": "A commitment with clear usage curves and room to grow."
+    }
+  ],
+  "expansion_plan": [
+    {
+      "horizon": "Land (0-3 months)",
+      "motion": "Win the autopilot agent workload after an eval on real traces.",
+      "trigger": "Agent success rate beats the current model on their eval."
+    },
+    {
+      "horizon": "Expand (3-6 months)",
+      "motion": "Move long-call summaries and add Claude Code for engineering.",
+      "trigger": "First enterprise customers go live on autopilot."
+    },
+    {
+      "horizon": "Scale (6-12 months)",
+      "motion": "Multi-surface annual commitment: API, Claude Code and Claude for Work.",
+      "trigger": "Next funding round or enterprise volume doubling."
+    }
+  ],
+  "commitment": {
+    "structure": "One annual agreement across the three surfaces, with an API commitment that ramps quarterly and seats that grow with headcount.",
+    "timing": "Propose after the autopilot eval and before their enterprise launch, when usage curves are predictable.",
+    "assumptions": [
+      "900 customers, about 40 calls per customer per month (fictional).",
+      "Roughly 30k tokens per call across summary, extraction and agent steps.",
+      "Autopilot adoption at 20% (Conservative), 40% (Base), 70% (Upside).",
+      "25 engineers on Claude Code; 30 to 35 non-engineers on Claude for Work."
+    ],
+    "scenarios": [
+      {
+        "name": "Conservative",
+        "api_mtok_per_month": 900,
+        "claude_code_seats": 15,
+        "claude_for_work_seats": 0,
+        "notes": "Autopilot only, engineering pilot."
+      },
+      {
+        "name": "Base",
+        "api_mtok_per_month": 1500,
+        "claude_code_seats": 25,
+        "claude_for_work_seats": 30,
+        "notes": "Autopilot plus summaries, all engineers."
+      },
+      {
+        "name": "Upside",
+        "api_mtok_per_month": 2600,
+        "claude_code_seats": 30,
+        "claude_for_work_seats": 35,
+        "notes": "All LLM workloads, company-wide seats."
+      }
+    ]
+  },
+  "competitive_defense": [
+    {
+      "pressure": "Another provider offers a deep discount to keep the summaries workload",
+      "response": "Compare cost per successful agent action on their own traces, not price per token."
+    },
+    {
+      "pressure": "Plan to move simple tasks to an open model",
+      "response": "Keep the high-stakes agent steps on Claude and help them route the rest; win the workloads that matter."
+    }
+  ],
+  "adoption_and_impact": {
+    "governance": [
+      "Data processing terms that enterprise customers accept",
+      "Eval suite owned by the Head of AI",
+      "Clear owner for model routing decisions"
+    ],
+    "metrics": [
+      {
+        "metric": "Agent action success rate",
+        "why": "Decides whether autopilot can ship to enterprise."
+      },
+      {
+        "metric": "Inference cost per call",
+        "why": "Main gross margin lever."
+      },
+      {
+        "metric": "Integration lead time",
+        "why": "Main blocker for enterprise deals."
+      }
+    ]
+  },
+  "risks": [
+    {
+      "risk": "Routing layer makes switching easy for them",
+      "mitigation": "Win on measured quality on the hardest steps and stay close to the eval owner."
+    },
+    {
+      "risk": "Usage forecast too optimistic",
+      "mitigation": "Quarterly ramp with a true-up instead of a flat annual number."
+    }
+  ],
+  "open_questions": [
+    "Which model runs autopilot today, and how is it scored?",
+    "What does an enterprise deal need from them on data and security?",
+    "How many tokens does an average call really use?",
+    "Who signs inference spend above the current level?",
+    "When is the next funding round planned?"
+  ],
+  "action_plan": [
+    {
+      "window": "30 days",
+      "action": "Map the routing layer and set up an eval on autopilot traces with the Head of AI."
+    },
+    {
+      "window": "60 days",
+      "action": "Land the autopilot workload; start a Claude Code pilot with the integrations team."
+    },
+    {
+      "window": "90 days",
+      "action": "Present the multi-surface commitment to the CTO and CFO, tied to the enterprise launch."
+    }
+  ],
+  "sources": [
+    {
+      "title": "Fictional demo data",
+      "url": "https://example.com/demo"
+    }
+  ]
+}
