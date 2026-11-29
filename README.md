@@ -4,7 +4,7 @@
 
 **An expansion-planning tool for an account executive who grows AI-native startups on Claude. Built with Claude Code, running on the Claude API.**
 
-[**Live demo →**](LIVE_DEMO_URL)
+[**Live demo →**](https://startup-expansion-planner.vercel.app)
 
 Type the name of an AI-native startup. Get back a sourced expansion strategy:
 
